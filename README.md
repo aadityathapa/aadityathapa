@@ -105,16 +105,11 @@ Named after the height of Everest in metres. A small software company I started 
 
 <div align="center">
 
-<a href="https://github.com/aadityathapa">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aadityathapa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&icon_color=bb9af7&text_color=c0caf5" alt="GitHub stats" />
-</a>
-<a href="https://github.com/aadityathapa">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aadityathapa&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=7aa2f7&text_color=c0caf5" alt="Top languages" />
-</a>
+![Followers](https://img.shields.io/github/followers/aadityathapa?style=for-the-badge&logo=github&color=7aa2f7&labelColor=1a1b26)
+![Stars](https://img.shields.io/github/stars/aadityathapa/CatppuccinQtile?style=for-the-badge&logo=github&color=bb9af7&labelColor=1a1b26&label=Qtile%20rice%20stars)
+![Last commit](https://img.shields.io/github/last-commit/aadityathapa/Pulse?style=for-the-badge&logo=git&color=7aa2f7&labelColor=1a1b26&label=pulse%20last%20commit)
 
 <img src="https://streak-stats.demolab.com?user=aadityathapa&theme=tokyonight&hide_border=true&background=1a1b26&ring=7aa2f7&fire=bb9af7&currStreakLabel=c0caf5" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aadityathapa&theme=tokyo-night&hide_border=true&bg_color=1a1b26&color=7aa2f7&line=bb9af7&point=c0caf5" alt="Contribution graph" width="98%" />
 
 </div>
 
